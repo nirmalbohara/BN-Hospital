@@ -1,0 +1,1027 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="B.N. Hospital, Ganeshman Chowk, Nepalgunj.">
+<title>B.N. Hospital | Nepalgunj</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #102b46;
+  --teal: #087f83;
+  --mint: #e9f6f4;
+  --ink: #24384a;
+  --muted: #667789;
+  --line: #e4ebef;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: "Manrope", sans-serif;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+h2 { font-size: clamp(2rem, 3.5vw, 3rem); }
+
+p { color: var(--muted); }
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1160px, calc(100% - 40px));
+  margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  padding: 9px 0;
+  font-size: 13px;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* HEADER AND HOSPITAL LOGO */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--line);
+}
+
+.navinner {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Hospital logo and name */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  color: var(--navy);
+  font-size: 18px;
+}
+
+/* Actual B.N. Hospital logo image */
+
+.logo {
+  width: 65px;
+  height: 65px;
+  flex: 0 0 65px;
+  object-fit: contain;
+  display: block;
+  border-radius: 50%;
+  background: white;
+}
+
+.brand small {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.navlinks a:hover { color: var(--teal); }
+
+.button {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  padding: 12px 19px;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 1px solid var(--teal);
+}
+
+.button:hover { background: #06696d; }
+
+.button.outline {
+  background: transparent;
+  color: var(--navy);
+  border-color: #b9cbd2;
+}
+
+.menu {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 25px;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+  background: linear-gradient(105deg, #f1f8f7, #e1f0ee);
+  padding: 75px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.hero h1 span { color: var(--teal); }
+
+.hero p { font-size: 17px; }
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.hero-image {
+  min-height: 420px;
+  border-radius: 20px;
+  background:
+    linear-gradient(0deg, #102b4655, transparent),
+    url("https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=1200&q=85")
+    center/cover;
+  position: relative;
+}
+
+.image-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: white;
+  padding: 13px 17px;
+  border-radius: 10px;
+}
+
+.image-label strong {
+  display: block;
+  color: var(--navy);
+}
+
+/* HIGHLIGHTS */
+
+.trustbar {
+  border-bottom: 1px solid var(--line);
+}
+
+.trustgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 22px 0;
+}
+
+.trustitem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.symbol {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--mint);
+  display: grid;
+  place-items: center;
+  color: var(--teal);
+  font-size: 20px;
+}
+
+.trustitem strong {
+  display: block;
+  color: var(--navy);
+}
+
+.trustitem small { color: var(--muted); }
+
+/* GENERAL SECTIONS */
+
+section { padding: 82px 0; }
+
+.sectionhead {
+  max-width: 700px;
+  margin-bottom: 35px;
+}
+
+.soft { background: #f5f9fa; }
+
+.aboutgrid, .contactgrid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.aboutimage {
+  height: 410px;
+  border-radius: 18px;
+  background:
+    url("https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1100&q=85")
+    center/cover;
+}
+
+.checkgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 24px;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.checkgrid b {
+  color: var(--teal);
+  margin-right: 7px;
+}
+
+/* SERVICE AND DOCTOR CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 26px;
+  box-shadow: 0 8px 28px #17384a08;
+}
+
+.cardicon {
+  width: 49px;
+  height: 49px;
+  border-radius: 13px;
+  background: var(--mint);
+  display: grid;
+  place-items: center;
+  color: var(--teal);
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.card p { font-size: 14px; }
+
+.doctor {
+  padding: 0;
+  overflow: hidden;
+}
+
+.doctorphoto {
+  height: 205px;
+  background: #e9f0f2;
+  display: grid;
+  place-items: center;
+  color: #718795;
+}
+
+.doctorbody { padding: 22px; }
+
+.doctorbody small {
+  color: var(--teal);
+  font-weight: 700;
+}
+
+/* ENT SECTION */
+
+.banner {
+  background: var(--navy);
+  color: white;
+  border-radius: 18px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.banner h2 { color: white; }
+.banner p { color: #d0dce4; }
+
+.tag {
+  display: inline-block;
+  background: var(--mint);
+  color: var(--teal);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.banner .button {
+  background: white;
+  color: var(--navy);
+  border-color: white;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin-top: 28px;
+}
+
+.step {
+  border-top: 3px solid var(--teal);
+  background: white;
+  padding: 20px;
+  border-radius: 0 0 10px 10px;
+}
+
+.step b {
+  font-size: 12px;
+  color: var(--teal);
+}
+
+.step h3 { margin: 8px 0; }
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 13px;
+}
+
+.gallery div {
+  height: 215px;
+  border-radius: 13px;
+  background-position: center;
+  background-size: cover;
+}
+
+.gallery div:first-child {
+  height: 443px;
+  grid-row: span 2;
+  background-image: url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=85");
+}
+
+.gallery div:nth-child(2) {
+  background-image: url("https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=800&q=85");
+}
+
+.gallery div:nth-child(3) {
+  background-image: url("https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=85");
+}
+
+.gallery div:nth-child(4) {
+  background-image: url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=85");
+}
+
+.gallery div:nth-child(5) {
+  background-image: url("https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=85");
+}
+
+/* CONTACT */
+
+.contactbox {
+  background: var(--mint);
+  border-radius: 17px;
+  padding: 28px;
+}
+
+.contactrow {
+  padding: 13px 0;
+  border-bottom: 1px solid #cfe5e2;
+}
+
+.contactrow strong {
+  display: block;
+  color: var(--navy);
+}
+
+.map {
+  width: 100%;
+  min-height: 340px;
+  border: 0;
+  border-radius: 17px;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #0b2238;
+  color: #d8e4eb;
+  padding: 45px 0 20px;
+}
+
+.footgrid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 35px;
+}
+
+.footer h3 { color: white; }
+.footer p, .footer a { color: #b6c7d2; }
+
+.copy {
+  border-top: 1px solid #294154;
+  margin-top: 30px;
+  padding-top: 17px;
+  font-size: 13px;
+  color: #9eb1be;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:850px) {
+  .navlinks {
+    display: none;
+    position: absolute;
+    top: 88px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .navlinks.open { display: flex; }
+  .menu { display: block; }
+  .navinner > .button { display: none; }
+
+  .hero-grid, .aboutgrid, .contactgrid, .banner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image { min-height: 330px; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: 1fr; }
+  .footgrid { grid-template-columns: 1fr 1fr; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+
+  .gallery div:first-child {
+    height: 280px;
+    grid-row: auto;
+    grid-column: span 2;
+  }
+}
+
+@media(max-width:560px) {
+  .container { width: calc(100% - 30px); }
+  .navinner { min-height: 76px; }
+  .logo { width: 53px; height: 53px; flex-basis: 53px; }
+
+  .navlinks { top: 76px; }
+  .hero { padding: 52px 0; }
+  .hero-image { min-height: 270px; }
+
+  .trustgrid { grid-template-columns: 1fr; }
+  .trustitem:nth-child(n+3) { display: none; }
+
+  section { padding: 60px 0; }
+
+  .cards, .checkgrid, .footgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner { padding: 26px; }
+
+  .gallery { gap: 8px; }
+  .gallery div { height: 140px; }
+  .gallery div:first-child { height: 190px; }
+
+  .doctorphoto { height: 175px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+  <div class="container">
+    <span>📍 Ganeshman Chowk, Nepalgunj, Banke, Nepal</span>
+    <span>Patient-focused care • Modern facilities</span>
+  </div>
+</div>
+
+<!-- HEADER WITH ACTUAL HOSPITAL LOGO -->
+
+<header class="navbar">
+  <div class="container navinner">
+
+    <a class="brand" href="#home">
+      <img
+        class="logo"
+        src="assets/bn-hospital-logo.webp"
+        alt="B.N. Hospital Nepalgunj Logo"
+      >
+      <span>
+        B.N. HOSPITAL
+        <small>NEPALGUNJ</small>
+      </span>
+    </a>
+
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#ent">ENT Care</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="button" href="#contact">Contact Hospital</a>
+
+    <button class="menu" aria-label="Toggle navigation"
+      onclick="document.getElementById('navlinks').classList.toggle('open')">
+      ☰
+    </button>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">Welcome to B.N. Hospital</div>
+
+      <h1>Care that puts <span>people</span> first.</h1>
+
+      <p>
+        A modern hospital in the heart of Nepalgunj, committed to
+        thoughtful patient care, professional medical services and
+        a welcoming environment.
+      </p>
+
+      <div class="actions">
+        <a class="button" href="#services">Explore Our Services</a>
+        <a class="button outline" href="#contact">Find Our Location</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-label">
+        <strong>B.N. Hospital</strong>
+        <small>Ganeshman Chowk, Nepalgunj</small>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+
+<div class="trustbar">
+  <div class="container trustgrid">
+
+    <div class="trustitem">
+      <span class="symbol">✚</span>
+      <span><strong>Patient-centred care</strong><small>Respectful and attentive support</small></span>
+    </div>
+
+    <div class="trustitem">
+      <span class="symbol">⌂</span>
+      <span><strong>Modern environment</strong><small>Clean and comfortable facilities</small></span>
+    </div>
+
+    <div class="trustitem">
+      <span class="symbol">♡</span>
+      <span><strong>Community health</strong><small>Awareness, screening and care</small></span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container aboutgrid">
+
+    <div class="aboutimage"></div>
+
+    <div>
+      <div class="eyebrow">About Our Hospital</div>
+
+      <h2>Designed with care. Built around people.</h2>
+
+      <p>
+        B.N. Hospital is located at Ganeshman Chowk, Nepalgunj.
+        The hospital was designed by a British architect and
+        inaugurated in 2024 by Dr. Neil Weir, founder of BrinOS UK.
+      </p>
+
+      <p>
+        We aim to provide a clean, modern and supportive environment
+        where patients can access assessment, treatment and guidance
+        with dignity and care.
+      </p>
+
+      <div class="checkgrid">
+        <div><b>✓</b>Modern hospital environment</div>
+        <div><b>✓</b>Patient-focused approach</div>
+        <div><b>✓</b>Community health awareness</div>
+        <div><b>✓</b>ENT assessment and care</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="soft" id="services">
+  <div class="container">
+
+    <div class="sectionhead">
+      <div class="eyebrow">Hospital Services</div>
+      <h2>Care and support for your health.</h2>
+      <p>
+        Explore the services available at B.N. Hospital.
+        Add other departments and facilities here after confirming
+        the details with the hospital.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="cardicon">耳</div>
+        <h3>ENT Assessment & Care</h3>
+        <p>
+          Assessment and treatment for ear, nose and throat concerns,
+          with further evaluation when needed.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="cardicon">＋</div>
+        <h3>Medical Consultation</h3>
+        <p>
+          Placeholder for confirmed outpatient consultation services,
+          specialties and visiting schedules.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="cardicon">✚</div>
+        <h3>Diagnostic Services</h3>
+        <p>
+          Placeholder for confirmed diagnostic facilities, tests
+          and investigations offered by the hospital.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ENT DEPARTMENT -->
+
+<section id="ent">
+  <div class="container">
+
+    <div class="sectionhead">
+      <div class="eyebrow">ENT Department</div>
+      <h2>Take ear, nose and throat health seriously.</h2>
+      <p>
+        Some ear conditions may become more difficult to treat when
+        care is delayed. If you notice a hearing or other ENT concern,
+        seek professional assessment rather than relying only on
+        home remedies.
+      </p>
+    </div>
+
+    <div class="banner">
+
+      <div>
+        <span class="tag">ENT Care at B.N. Hospital</span>
+        <h2>Early assessment can make a difference.</h2>
+        <p>
+          Following ear screening, some patients may need further
+          evaluation. Where a condition is complex, surgery may be
+          considered after specialist assessment.
+        </p>
+      </div>
+
+      <div>
+        <p><strong>Ear Health Message</strong></p>
+        <p>
+          Do not ignore persistent ear symptoms or assume they are
+          normal. Timely medical advice can help identify problems
+          and appropriate treatment options.
+        </p>
+        <a class="button" href="#contact">Visit B.N. Hospital</a>
+      </div>
+
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <b>01 / BEFORE SURGERY</b>
+        <h3>Pre-operative assessment</h3>
+        <p>
+          Patients scheduled for surgery are requested to arrive
+          one day before the planned procedure, as advised by
+          the care team.
+        </p>
+      </div>
+
+      <div class="step">
+        <b>02 / AFTER SURGERY</b>
+        <h3>Recovery and observation</h3>
+        <p>
+          Post-operative ward stay is generally around one or two
+          days, depending on the procedure and the treating doctor's
+          advice.
+        </p>
+      </div>
+
+      <div class="step">
+        <b>03 / FOLLOW-UP</b>
+        <h3>Review after one week</h3>
+        <p>
+          Patients are generally asked to return after one week
+          for follow-up and dressing removal, as instructed by
+          their doctor.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+
+<section class="soft" id="doctors">
+  <div class="container">
+
+    <div class="sectionhead">
+      <div class="eyebrow">Our Medical Team</div>
+      <h2>Meet our ENT doctors.</h2>
+      <p>
+        Doctor profiles use the information currently provided.
+        Add confirmed qualifications, schedules and photographs
+        before publishing.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card doctor">
+        <div class="doctorphoto">Doctor photograph to be added</div>
+        <div class="doctorbody">
+          <small>ENT</small>
+          <h3>Dr. Kapil Shahi</h3>
+          <p>
+            ENT assessment and treatment. Trained by specialist
+            ENT surgeons associated with BrinOS UK.
+          </p>
+        </div>
+      </div>
+
+      <div class="card doctor">
+        <div class="doctorphoto">Doctor photograph to be added</div>
+        <div class="doctorbody">
+          <small>ENT</small>
+          <h3>Dr. Sana Mehrāj Kidwai</h3>
+          <p>
+            ENT assessment and treatment. Trained by specialist
+            ENT surgeons associated with BrinOS UK.
+          </p>
+        </div>
+      </div>
+
+      <div class="card doctor">
+        <div class="doctorphoto">Doctor photograph to be added</div>
+        <div class="doctorbody">
+          <small>ENT</small>
+          <h3>Dr. Sagun Shrestha</h3>
+          <p>
+            Provides ENT assessment, treatment and surgical care
+            when clinically required.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+  <div class="container">
+
+    <div class="sectionhead">
+      <div class="eyebrow">Hospital Gallery</div>
+      <h2>A look inside B.N. Hospital.</h2>
+      <p>
+        Temporary sample photographs are shown below. Replace them
+        with actual hospital, department, staff and facility photographs.
+      </p>
+    </div>
+
+    <div class="gallery">
+      <div title="Replace with hospital exterior"></div>
+      <div title="Replace with facility photo"></div>
+      <div title="Replace with clinical area"></div>
+      <div title="Replace with patient area"></div>
+      <div title="Replace with hospital team"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="soft" id="contact">
+  <div class="container">
+
+    <div class="sectionhead">
+      <div class="eyebrow">Contact & Location</div>
+      <h2>We are here to help.</h2>
+      <p>
+        Visit B.N. Hospital at Ganeshman Chowk, Nepalgunj.
+        Contact the hospital directly for current clinic hours,
+        doctor availability and service details.
+      </p>
+    </div>
+
+    <div class="contactgrid">
+
+      <div class="contactbox">
+
+        <div class="contactrow">
+          <strong>Hospital Address</strong>
+          Ganeshman Chowk, Nepalgunj, Banke, Nepal
+        </div>
+
+        <div class="contactrow">
+          <strong>Phone</strong>
+           081-590493 || 9848029845
+        </div>
+<!--  
+        <div class="contactrow">
+          <strong>Email</strong>
+          info@bnhospital.com.np
+        </div>
+-->
+        <div class="contactrow">
+          <strong>Opening Hours</strong>
+          9AM to 4PM || Sunday-Friday || Saturday-Closed
+        </div>
+
+        <div class="actions">
+          <a class="button"
+             href="https://www.facebook.com/people/BN-Hospital-Nepalgunj/61573992485353/"
+             target="_blank" rel="noopener">
+             Visit Facebook
+          </a>
+		  <a class="button"
+             href="https://www.tiktok.com/@bnhospital?_r=1"
+             target="_blank" rel="noopener">
+             Visit Tiktok
+          </a>
+          <a class="button outline"
+             href="https://www.google.com/maps/search/?api=1&query=B.N.+Hospital+Ganeshman+Chowk+Nepalgunj"
+             target="_blank" rel="noopener">
+             Open Google Maps
+          </a>
+        </div>
+
+      </div>
+
+      <iframe
+        class="map"
+        title="B.N. Hospital Nepalgunj Map"
+        loading="lazy"
+        src="https://maps.google.com/maps?q=B.N.%20Hospital%20Ganeshman%20Chowk%20Nepalgunj&z=15&output=embed">
+      </iframe>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footgrid">
+
+      <div>
+        <h3>B.N. Hospital</h3>
+        <p>
+          Modern, patient-focused hospital care in Nepalgunj.
+          Visit us at Ganeshman Chowk.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <p>
+          <a href="#about">About</a><br>
+          <a href="#services">Services</a><br>
+          <a href="#doctors">Our Doctors</a><br>
+          <a href="#ent">ENT Department</a>
+        </p>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>
+          Ganeshman Chowk, Nepalgunj<br>
+          081-590493||9848029845<br>
+          <a href="https://www.facebook.com/people/BN-Hospital-Nepalgunj/61573992485353/"
+             target="_blank" rel="noopener">Facebook Page</a>
+		 <a href="https://www.tiktok.com/@bnhospital?_r=1"
+             target="_blank" rel="noopener">Tiktok</a>		 
+        </p>
+      </div>
+
+    </div>
+
+    <div class="copy">
+      © <span id="year"></span> B.N. Hospital, Nepalgunj.
+      All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+document.querySelectorAll("#navlinks a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navlinks").classList.remove("open");
+  });
+});
+</script>
+
+</body>
+</html>
