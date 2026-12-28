@@ -649,6 +649,34 @@ section { padding: 82px 0; }
   .nav-dropdown.open .arrow {
     transform: rotate(180deg);
   }
+/* MAP + VIDEO COLUMN */
+
+.contactgrid {
+  align-items: start;
+}
+
+.mapcol {
+  display: grid;
+  gap: 24px;
+}
+
+.mapcol .map {
+  min-height: 340px;
+}
+
+.videobox h3 {
+  margin: 0 0 12px;
+}
+
+.mapcol .video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 320px;
+  border: 0;
+  border-radius: 17px;
+  background: #e9f0f2;
+}  		
 }
 </style>
 </head>
@@ -1168,16 +1196,26 @@ section { padding: 82px 0; }
         </div>
 
       </div>
-
+<div class="mapcol">
       <iframe
         class="map"
         title="B.N. Hospital Nepalgunj Map"
         loading="lazy"
         src="https://maps.google.com/maps?q=B.N.%20Hospital%20Nepalgunj&ll=28.05310451503289,81.6161684878671&z=17&iwloc=A&output=embed">
-      </iframe>
-
-    </div>
+      </iframe>	
+<div class="videobox">
+    <h3>Watch: how to reach B.N. Hospital</h3>
+    <iframe
+      class="video"
+      title="How to reach B.N. Hospital"
+      loading="lazy"
+      src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/1755443222018630&show_text=false"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>	
+	
   </div>
+</div>	
 </section>
 
 </main>
